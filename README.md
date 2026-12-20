@@ -1,85 +1,63 @@
 # Student Management System
 
 ## Project Overview
+The Student Management System is a MySQL-based database project designed to manage student information, departments, teachers, courses, enrollments, classrooms, examination results, and attendance records.
 
-The Student Management System is a database project developed using MySQL. It is designed to manage student information, departments, teachers, courses, classrooms, course enrollments, academic results, and attendance records.
+## Project Information
+- **Project Name:** Student Management System
+- **Course:** Database Fundamentals
+- **School:** CIE
+- **Major:** CST
+- **Student Name:** RAHMAN ASIFUR
+- **Student ID:** 202453080137
+- **Database:** MySQL
+- **Database Name:** `student_management_system`
 
-The project demonstrates relational database design, table creation, primary keys, foreign keys, constraints, SQL queries, and relationships between tables.
+## Database Structure
 
-## Technologies Used
+The database contains 8 tables and 41 sample records.
 
-- MySQL Community Server 8.4.13
-- MySQL Workbench 26.10
-- SQL
-- MySQL InnoDB Storage Engine
+| Table | Description |
+|---|---|
+| departments | Stores department information |
+| students | Stores student information |
+| teachers | Stores teacher information |
+| courses | Stores course information |
+| classrooms | Stores classroom information |
+| enrollments | Records student course enrollments |
+| results | Stores student examination results |
+| attendance | Records student attendance |
 
-## Database Information
+## Relationships
 
-**Database Name:** `student_management_system`
+The database uses Primary Keys and Foreign Keys to maintain referential integrity.
 
-**Total Tables:** 8
-
-**Total Sample Records:** 41
-
-## Database Tables
-
-| Table | Records | Description |
-|---|---:|---|
-| departments | 4 | Department information |
-| students | 5 | Student information |
-| teachers | 4 | Teacher information |
-| courses | 5 | Course information |
-| classrooms | 5 | Classroom information |
-| enrollments | 6 | Student course enrollments |
-| results | 6 | Academic results |
-| attendance | 6 | Student attendance records |
-
-## Main Features
-
-- Store and manage student information.
-- Organize students by department.
-- Maintain teacher information.
-- Manage courses and course assignments.
-- Store classroom information.
-- Record student course enrollments.
-- Maintain academic assessment results.
-- Track student attendance.
-- Use primary keys and foreign keys to maintain relational integrity.
-- Retrieve related information using SQL JOIN queries.
-
-## Database Relationships
-
-- Students are connected to departments through `department_id`.
-- Teachers are connected to departments through `department_id`.
-- Courses are connected to departments and teachers.
-- Enrollments connect students with courses.
-- Results are connected to enrollments.
-- Attendance records are connected to enrollments.
-- Classrooms are maintained as a separate table.
-
-## Project Team
-
-**Member 1:** RAHMAN ASIFUR
-
-**Member 2:** Team Member
-
-## How to Import the Database
-
-1. Install MySQL Server and MySQL Workbench.
-2. Open MySQL Workbench and connect to your MySQL server.
-3. Open the provided final SQL backup file.
-4. Import the SQL file into a fresh database environment.
-5. Execute the script to create the database tables and insert sample records.
-6. Verify the tables and records after execution.
-
-**Important:** The SQL backup contains `DROP TABLE` statements. Import it only into a fresh or disposable database, not an existing database containing important data.
+- Students → Departments
+- Teachers → Departments
+- Courses → Departments
+- Courses → Teachers
+- Enrollments → Students
+- Enrollments → Courses
+- Results → Enrollments
+- Attendance → Enrollments
 
 ## Project Files
 
-- `Student_Management_System_Final_Corrected.sql` — Final SQL database backup.
-- `Student_Management_System.mwb` — Database model (update this model to reflect all eight tables before final submission).
-- `Student_Management_System_ERD.png` — Entity Relationship Diagram (update to reflect all eight tables before final submission).
+- `Student_Management_System_Member1_Complete.sql` – SQL database script
+- `Student_Management_System.mwb` – MySQL Workbench model
+- `Student_Management_System_ERD.png` – Entity Relationship Diagram
+
+## Technologies Used
+- MySQL
+- MySQL Workbench
+- SQL
+
+## Project Objectives
+1. Design a relational database for student management.
+2. Store and organize student and academic information.
+3. Establish relationships using Primary Keys and Foreign Keys.
+4. Maintain data integrity.
+5. Practice SQL database creation, insertion, and querying.
 
 ## Conclusion
-
-This project demonstrates the practical application of relational database management concepts through a Student Management System. It provides a foundation for managing academic information and can be extended with additional features such as timetable management, course scheduling, and advanced reporting.
+This project demonstrates the design and implementation of a relational Student Management System using MySQL. It provides practical experience in database design, table relationships, constraints, and SQL operations.
